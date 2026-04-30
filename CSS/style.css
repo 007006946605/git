@@ -1,0 +1,303 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #e4e4e4;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Header Styles */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(233, 69, 96, 0.3);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    margin-bottom: 10px;
+}
+
+header p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1rem;
+}
+
+/* Exercise Section Styles */
+.exercise-section {
+    background: linear-gradient(145deg, #1e2a4a 0%, #1a1a2e 100%);
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.exercise-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+.exercise-section h2 {
+    font-size: 1.3rem;
+    color: #e94560;
+    margin-bottom: 8px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(233, 69, 96, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.exercise-section h2::before {
+    content: '→';
+    color: #e94560;
+    font-weight: bold;
+}
+
+.exercise-section p {
+    color: #a0a0a0;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+/* Input Group Styles */
+.input-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.input-group input,
+.input-group select {
+    flex: 1;
+    min-width: 140px;
+    padding: 12px 16px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.input-group input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    outline: none;
+    border-color: #e94560;
+    background: rgba(233, 69, 96, 0.1);
+    box-shadow: 0 0 20px rgba(233, 69, 96, 0.2);
+}
+
+.input-group input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.input-group input[type="number"]::-webkit-outer-spin-button,
+.input-group input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.input-group select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23ffffff' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10l-5 5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 35px;
+}
+
+.input-group select option {
+    background: #1a1a2e;
+    color: #fff;
+}
+
+/* Button Styles */
+button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #e94560 0%, #ff6b6b 100%);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(233, 69, 96, 0.3);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(233, 69, 96, 0.5);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Result Display Styles */
+.resultado {
+    margin-top: 15px;
+    padding: 15px 20px;
+    background: rgba(233, 69, 96, 0.15);
+    border-left: 4px solid #e94560;
+    border-radius: 0 10px 10px 0;
+    color: #fff;
+    font-size: 1rem;
+    min-height: 20px;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Inline Inputs (for exercises with inputs on same line) */
+.inline-inputs {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.inline-inputs input,
+.inline-inputs select {
+    padding: 12px 16px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.inline-inputs input:focus,
+.inline-inputs select:focus {
+    outline: none;
+    border-color: #e94560;
+    background: rgba(233, 69, 96, 0.1);
+}
+
+.inline-inputs select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23ffffff' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10l-5 5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 35px;
+}
+
+.inline-inputs select option {
+    background: #1a1a2e;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    .exercise-section {
+        padding: 20px;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    .input-group input,
+    .input-group select {
+        width: 100%;
+    }
+
+    .inline-inputs {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* Additional Visual Enhancements */
+.exercise-section:nth-child(odd) {
+    border-left: 4px solid #e94560;
+}
+
+.exercise-section:nth-child(even) {
+    border-left: 4px solid #4ecca3;
+}
+
+.exercise-section:nth-child(even) h2::before {
+    content: '✓';
+    color: #4ecca3;
+}
+
+.exercise-section:nth-child(even) h2 {
+    color: #4ecca3;
+    border-bottom-color: rgba(78, 204, 163, 0.3);
+}
+
+/* Success/Error States for Results */
+.resultado.success {
+    background: rgba(78, 204, 163, 0.15);
+    border-left-color: #4ecca3;
+    color: #4ecca3;
+}
+
+.resultado.error {
+    background: rgba(233, 69, 96, 0.15);
+    border-left-color: #e94560;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}

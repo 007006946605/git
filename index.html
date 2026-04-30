@@ -3,8 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<title>JavaScript - Primeiros Passos</title>
+    <link rel="stylesheet" href="./CSS/style.css">
 </head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>JavaScript</h1>
+            <p>Primeiros Passos - 35 Exercícios</p>
+        </header>
+
+        <main>
 <body>
    <h1>Java Script-primeiros passos</h1> 
    <h2>1-saída-alert()</h2>
@@ -28,7 +38,6 @@
    <input type="number" id="num2" placeholder="Número 2">
    <button onclick="somar()">Somar</button>
    <div id="res3" class="resultado"></div>
-   <script src="./JS/script.js"></script>
    <h2>6.média escolar</h2>
    <p>insira as 3 notas:</p>
    <input type="number" id="nota1" placeholder="Nota 1">
@@ -69,7 +78,7 @@
    <input type="number" id="anoAtual" placeholder="Ano Atual">
    <button onclick="verificarIdade()">Verificar Idade</button>
    <div id="res10" class="resultado"></div>
-   <h2>13.Calculadora de IMC</h2>
+   <h2>13.Calculadora de IMC</h2> 
    <p>Insira o peso (kg) e a altura (m):</p>
    <input type="number" id="peso" placeholder="Peso (kg)">
    <input type="number" id="alturaIMC" placeholder="Altura (m)">
@@ -86,6 +95,171 @@
    <input type="number" id="numComp2" placeholder="Número 2">
    <button onclick="compararNumeros()">Comparar</button>
    <div id="res13" class="resultado"></div>
+
+   <h2>16. Classificação de Triângulos</h2>
+   <p>Digite os três lados do triângulo:</p>
+   <input type="number" id="lado1" placeholder="Lado 1" min="0" step="0.01">
+   <input type="number" id="lado2" placeholder="Lado 2" min="0" step="0.01">
+   <input type="number" id="lado3" placeholder="Lado 3" min="0" step="0.01">
+   <br><br>
+   <button onclick="classificarTriangulo()">Classificar</button>
+   <div id="res14" class="resultado"></div>
+
+   <h2>17. Menu de Bebidas</h2>
+   <p>Escolha uma bebida:</p>
+   <select id="bebida">
+       <option value="">Selecione</option>
+       <option value="1">1 - Suco</option>
+       <option value="2">2 - Refrigerante</option>
+       <option value="3">3 - Água</option>
+   </select>
+   <br><br>
+   <button onclick="escolherBebida()">Escolher</button>
+   <div id="res15" class="resultado"></div>
+
+   <h2>18. Vogal ou Consoante</h2>
+   <p>Digite uma letra:</p>
+   <input type="text" id="letra" maxlength="1" placeholder="Letra">
+   <br><br>
+   <button onclick="verificarLetra()">Verificar</button>
+   <div id="res16" class="resultado"></div>
+
+   <h2>19. Calculadora Simples</h2>
+   <p>Digite dois números e escolha a operação:</p>
+   <input type="number" id="numCalc1" placeholder="Número 1" step="any">
+   <select id="operacao">
+       <option value="+">+</option>
+       <option value="-">-</option>
+       <option value="*">*</option>
+       <option value="/">/</option>
+   </select>
+   <input type="number" id="numCalc2" placeholder="Número 2" step="any">
+   <br><br>
+   <button onclick="calcularSimples()">Calcular</button>
+   <div id="res17" class="resultado"></div>
+
+   <h2>20. Conversor de Moedas</h2>
+   <p>Digite o valor em Reais e escolha a moeda:</p>
+   <input type="number" id="valorMoeda" placeholder="Valor em R$" min="0" step="0.01">
+   <select id="moeda">
+       <option value="">Selecione</option>
+       <option value="1">1 - Dólar</option>
+       <option value="2">2 - Euro</option>
+       <option value="3">3 - Peso Argentino</option>
+   </select>
+   <br><br>
+   <button onclick="converterMoeda()">Converter</button>
+   <div id="res18" class="resultado"></div>
+
+   <h2>21. Contagem Progressiva</h2>
+   <p>Clique para mostrar os números de 1 a 50:</p>
+   <button onclick="contarProgressiva()">Contar</button>
+   <div id="res19" class="resultado"></div>
+
+   <h2>22. Tabuada Dinâmica</h2>
+   <p>Digite um número para ver sua tabuada:</p>
+   <input type="number" id="numeroTabuada" placeholder="Número" step="1">
+   <br><br>
+   <button onclick="mostrarTabuada()">Mostrar Tabuada</button>
+   <div id="res20" class="resultado"></div>
+
+   <h2>23. Somador de Números</h2>
+   <p>Digite 5 números:</p>
+   <input type="number" id="numSum1" placeholder="Número 1" step="any">
+   <input type="number" id="numSum2" placeholder="Número 2" step="any">
+   <input type="number" id="numSum3" placeholder="Número 3" step="any">
+   <input type="number" id="numSum4" placeholder="Número 4" step="any">
+   <input type="number" id="numSum5" placeholder="Número 5" step="any">
+   <br><br>
+   <button onclick="somarNumeros()">Somar</button>
+   <div id="res21" class="resultado"></div>
+
+   <h2>24. Apenas os Pares</h2>
+   <p>Clique para mostrar os números pares de 1 a 100:</p>
+   <button onclick="mostrarPares()">Mostrar Pares</button>
+   <div id="res22" class="resultado"></div>
+
+   <h2>25. Fatorial de um Número</h2>
+   <p>Digite um número para calcular o fatorial:</p>
+   <input type="number" id="numeroFatorial" placeholder="Número" min="0" step="1">
+   <br><br>
+   <button onclick="calcularFatorial()">Calcular</button>
+   <div id="res23" class="resultado"></div>
+
+   <h2>26. Validação de Dados</h2>
+   <p>Clique para inserir uma nota válida (0 a 10):</p>
+   <button onclick="validarNota()">Inserir Nota</button>
+   <div id="res24" class="resultado"></div>
+
+   <h2>27. Média de Idades</h2>
+   <p>Clique para inserir idades (digite 0 para parar):</p>
+   <button onclick="calcularMediaIdades()">Calcular Média</button>
+   <div id="res25" class="resultado"></div>
+
+   <h2>28. Lista de Nomes</h2>
+   <p>Clique para mostrar a lista de alunos:</p>
+   <button onclick="mostrarNomes()">Mostrar Nomes</button>
+   <div id="res26" class="resultado"></div>
+
+   <h2>29. Maior Valor no Array</h2>
+   <p>Digite 10 números:</p>
+   <input type="number" id="numMaior1" placeholder="Número 1" step="any">
+   <input type="number" id="numMaior2" placeholder="Número 2" step="any">
+   <input type="number" id="numMaior3" placeholder="Número 3" step="any">
+   <input type="number" id="numMaior4" placeholder="Número 4" step="any">
+   <input type="number" id="numMaior5" placeholder="Número 5" step="any">
+   <input type="number" id="numMaior6" placeholder="Número 6" step="any">
+   <input type="number" id="numMaior7" placeholder="Número 7" step="any">
+   <input type="number" id="numMaior8" placeholder="Número 8" step="any">
+   <input type="number" id="numMaior9" placeholder="Número 9" step="any">
+   <input type="number" id="numMaior10" placeholder="Número 10" step="any">
+   <br><br>
+   <button onclick="encontrarMaior()">Encontrar Maior</button>
+   <div id="res27" class="resultado"></div>
+
+   <h2>30. Inversor de Ordem</h2>
+   <p>Digite 5 números:</p>
+   <input type="number" id="numInv1" placeholder="Número 1" step="any">
+   <input type="number" id="numInv2" placeholder="Número 2" step="any">
+   <input type="number" id="numInv3" placeholder="Número 3" step="any">
+   <input type="number" id="numInv4" placeholder="Número 4" step="any">
+   <input type="number" id="numInv5" placeholder="Número 5" step="any">
+   <br><br>
+   <button onclick="inverterOrdem()">Inverter Ordem</button>
+   <div id="res28" class="resultado"></div>
+
+   <h2>31. Localizador de Nomes</h2>
+   <p>Digite um nome para verificar se está na lista:</p>
+   <input type="text" id="nomeBusca" placeholder="Nome">
+   <br><br>
+   <button onclick="verificarNome()">Verificar</button>
+   <div id="res29" class="resultado"></div>
+
+   <h2>32. Filtro de Notas</h2>
+   <p>Clique para ver quantas notas estão acima da média (7.0):</p>
+   <button onclick="filtrarNotas()">Filtrar Notas</button>
+   <div id="res30" class="resultado"></div>
+
+   <h2>33. Login de Acesso</h2>
+   <p>Digite o login:</p>
+   <input type="text" id="login" placeholder="Login">
+   <br><br>
+   <button onclick="verificarLogin()">Verificar Acesso</button>
+   <div id="res31" class="resultado"></div>
+
+   <h2>34. Média de Vendas Mensais</h2>
+   <p>Clique para ver o total vendido e a média mensal:</p>
+   <button onclick="calcularVendas()">Calcular Vendas</button>
+   <div id="res32" class="resultado"></div>
+
+   <h2>35. Carrinho de Compras</h2>
+   <p>Clique para cadastrar 3 itens:</p>
+   <button onclick="cadastrarItens()">Cadastrar Itens</button>
+   <div id="res33" class="resultado"></div>
+
+   <script src="./JS/script.js"></script>
+</body>
+</html>
 
 
 
