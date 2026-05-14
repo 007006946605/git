@@ -15,10 +15,11 @@ function somar() {
     let num2 = parseFloat(document.getElementById("num2").value);
     if (isNaN(num1) || isNaN(num2)) {
         alert("Por favor, insira números válidos.");
-     } else {}
-     let resultado = num1 + num2;
-    document.getElementById("res3").innerHTML = num1 +"+" + num2 + "=" + resultado;
-     }
+        return;
+    }
+    let resultado = num1 + num2;
+    document.getElementById("res3").innerHTML = num1 + " + " + num2 + " = " + resultado;
+}
 function calcularMedia() {
     let nota1 = parseFloat(document.getElementById("nota1").value);
     let nota2 = parseFloat(document.getElementById("nota2").value);
